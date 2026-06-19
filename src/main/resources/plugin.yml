@@ -1,0 +1,15 @@
+name: VoidstepDaggers
+version: ${version}
+main: com.modforge.voidstep.VoidstepDaggersPlugin
+api-version: "1.21"
+author: ModForge
+description: Craftable stealth daggers with blink attacks, smoke bursts, and backstab damage.
+commands:
+  voidstep:
+    description: Gives the player Voidstep Daggers.
+    usage: /voidstep
+    permission: voidstep.give
+permissions:
+  voidstep.give:
+    description: Allows giving Voidstep Daggers.
+    default: op
